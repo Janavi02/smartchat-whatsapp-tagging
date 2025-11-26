@@ -1,0 +1,5 @@
+.composerWrap { display:flex; gap:8px; padding:12px; border-top:1px solid #eee; align-items:flex-end; position:relative; }
+.editor { flex:1; min-height:44px; max-height:140px; border-radius:12px; padding:10px; background:#fff; border:1px solid #ddd; overflow:auto; }
+.editor:empty:before { content:attr(placeholder); color:#aaa; }
+.tag { background:#DCEFFE; color:#0B3D91; padding:4px 8px; border-radius:12px; margin-right:4px; display:inline-block; }
+.sendBtn { background:#6a4cff; color:#fff; border:none; padding:8px 12px; border-radius:10px; cursor:pointer; }

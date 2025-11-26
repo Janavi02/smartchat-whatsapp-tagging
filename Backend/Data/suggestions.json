@@ -1,0 +1,9 @@
+[
+  { "id": "u1", "label": "Aarav Patel", "type":"user" },
+  { "id": "u2", "label": "Aditi Sharma", "type":"user" },
+  { "id": "u3", "label": "Rohit Singh", "type":"user" },
+  { "id": "u4", "label": "Sneha Gupta", "type":"user" },
+  { "id": "u5", "label": "Android Team", "type":"team" },
+  { "id": "u6", "label": "ServerTeam", "type":"team" },
+  { "id": "u7", "label": "SmartChat", "type":"bot" }
+]

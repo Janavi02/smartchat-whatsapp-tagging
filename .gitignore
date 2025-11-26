@@ -1,0 +1,17 @@
+# Ignore node modules
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Ignore build files
+.next/
+out/
+dist/
+
+# Ignore env files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db

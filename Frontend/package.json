@@ -1,0 +1,19 @@
+{
+  "name": "smartchat-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^1.9.5",
+    "next": "13.5.4",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-redux": "^8.1.2",
+    "swr": "^2.2.0",
+    "uuid": "^9.0.0"
+  }
+}
